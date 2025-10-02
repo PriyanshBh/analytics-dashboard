@@ -1,7 +1,9 @@
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
 import { stringifyFilters } from '../utils/query.js';
 
-const API = '/api';
+// const API = '/api';    //   Use this for running locally 
+const API = 'https://analytics-dashboard-sroi.onrender.com/api';   //for Live Demo the Backend is hosted here...
+
 
 async function fetchJson(url, options) {
   const response = await fetch(url, options);
