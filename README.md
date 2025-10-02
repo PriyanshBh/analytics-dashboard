@@ -98,17 +98,8 @@ Run all tests with:
 npm test
 ```
 
-## CI status
-
-Continuous integration is not configured for this repository. Add your preferred provider (GitHub Actions, CircleCI, etc.) to run `npm run lint` and `npm test` on pull requests.
 
 ## Deployment
 
 The Vite build output (`npm run build`) can be hosted on any static host (Vercel, Netlify, S3 + CloudFront). The mock API can run alongside the static site via the provided Express server or be replaced with a real analytics service.
 
-## Future enhancements
-
-- WebSocket push updates for real-time chart/table refreshes.
-- Theme toggle (light/dark) persisted per user.
-- User detail drawer when selecting a row.
-- Background job for server-side generated CSV when selections exceed hundreds of thousands of rows.
